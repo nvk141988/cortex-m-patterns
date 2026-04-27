@@ -1,0 +1,14 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Dev Container",
+            "type": "shell",
+            "command": "docker run -it --rm -v ${workspaceFolder}:/workspace cortex-m-snippets /bin/bash",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}
